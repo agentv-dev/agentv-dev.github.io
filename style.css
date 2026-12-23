@@ -237,3 +237,11 @@ details p{color:var(--muted);margin-top:12px;animation:in .4s var(--ease)}
 .play svg{width:32px;height:32px;fill:#fff;margin-left:3px}
 @media (max-width:860px){.video{grid-template-columns:1fr;gap:36px}}
 @media (prefers-reduced-motion:reduce){.play{transition:none}}
+/* YouTube links */
+.btn svg.yt{width:21px;height:21px}
+.foot svg.yt{width:18px;height:18px;vertical-align:-4px}
+.nav{gap:14px}.nav nav{margin-right:10px}
+.video-channel{margin-top:18px;color:var(--muted)}
+@media (max-width:960px){.nav .btn+.btn{margin-left:0}}
+@media (max-width:1180px) and (min-width:961px){.nav nav{gap:18px}.yt-word{display:none}}
+@media (max-width:480px){.yt-word{display:none}}

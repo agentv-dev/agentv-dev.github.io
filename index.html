@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://agentv-dev.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/shield.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,6 +30,7 @@
     <a href="#install">Install</a>
     <a href="#faq">FAQ</a>
   </nav>
+  <a class="btn btn-ghost btn-sm" href="https://www.youtube.com/@AgentVDev" rel="noopener" aria-label="AgentV on YouTube"><svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><use href="#yt"/></svg> <span class="yt-word">YouTube</span></a>
   <a class="btn btn-ghost btn-sm" href="https://github.com/agentv-dev/agentv-shield" rel="noopener">
     <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg> GitHub
   </a>
@@ -48,6 +49,7 @@
       <div class="cta reveal">
         <a class="btn btn-primary" href="#install">Get started <span aria-hidden="true">→</span></a>
         <a class="btn btn-ghost" href="https://github.com/agentv-dev/agentv-shield" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg> Star on GitHub</a>
+        <a class="btn btn-ghost" href="#video"><svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><use href="#yt"/></svg> Watch the video</a>
       </div>
       <ul class="trust reveal">
         <li>No account</li><li>No telemetry</li><li>Runs locally</li><li>Apache-2.0</li>
@@ -77,16 +79,17 @@
 <section class="section" id="video">
   <div class="wrap video">
     <div class="video-copy">
-      <p class="eyebrow reveal">2-minute video</p>
+      <p class="eyebrow">2-minute video</p>
       <h2 class="reveal">Do you know what your AI agent did today?</h2>
-      <p class="sub reveal">See AgentV Shield in action: watch your agent's commands live, pause a dangerous one, read every warning in plain words and replay a session step by step.</p>
-      <div class="cta reveal">
+      <p class="sub">See AgentV Shield in action: watch your agent's commands live, pause a dangerous one, read every warning in plain words and replay a session step by step.</p>
+      <div class="cta">
         <a class="btn btn-primary" href="#install">Get started <span aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="https://www.youtube.com/shorts/MeS1QgtWT9M" rel="noopener">Watch on YouTube</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/shorts/MeS1QgtWT9M" rel="noopener"><svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><use href="#yt"/></svg> Watch on YouTube</a>
       </div>
-      <p class="video-note reveal">Nothing is loaded from YouTube until you press play.</p>
+      <p class="video-channel">More videos on our channel: <a href="https://www.youtube.com/@AgentVDev" rel="noopener">youtube.com/@AgentVDev</a></p>
+      <p class="video-note">Nothing is loaded from YouTube until you press play.</p>
     </div>
-    <div class="phone reveal" id="phone">
+    <div class="phone" id="phone">
       <a href="https://www.youtube.com/shorts/MeS1QgtWT9M" rel="noopener" data-video="MeS1QgtWT9M" aria-label="Play the AgentV Shield video, 2 minutes">
         <img src="assets/video-poster.jpg" width="402" height="720" loading="lazy" decoding="async" alt="">
         <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
@@ -279,10 +282,10 @@
       <a href="https://github.com/agentv-dev/agentv-shield/blob/main/SECURITY.md" rel="noopener">Security</a>
       <a href="https://github.com/agentv-dev/agentv-shield/blob/main/LICENSE" rel="noopener">Apache-2.0</a>
       <a href="https://www.linkedin.com/company/145622751" rel="noopener">LinkedIn</a>
-      <a href="https://www.youtube.com/@AgentVDev" rel="noopener">YouTube</a>
+      <a href="https://www.youtube.com/@AgentVDev" rel="noopener"><svg class="yt" viewBox="0 0 24 24" aria-hidden="true"><use href="#yt"/></svg> YouTube</a>
       <a href="https://buymeacoffee.com/agentvb" rel="noopener">☕ Support</a>
     </nav>
-    <small>© The AgentV Shield Authors. This site sets no cookies and loads nothing from third parties.</small>
+    <small>© The AgentV Shield Authors. This site sets no cookies and loads nothing from third parties unless you play the video.</small>
   </div>
 </footer>
 
@@ -290,9 +293,10 @@
   <defs>
     <linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
     <symbol id="shield" viewBox="0 0 32 32"><path d="M16 2 4 6.5v8.2c0 7.3 5.1 13.4 12 15.3 6.9-1.9 12-8 12-15.3V6.5L16 2Z" fill="url(#sg)"/><path d="m10.5 16 3.8 3.8 7.4-7.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="yt" viewBox="0 0 24 24"><path fill="#ff3d3d" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.800a3 3 0 0 0 2.100 2.100c1.900.5 8.900.5 8.900.5s7 0 8.900-.5A3 3 0 0 0 23 16.800 31 31 0 0 0 23.500 12 31 31 0 0 0 23 7.200Z"/><path fill="#fff" d="m9.700 15.200 6-3.200-6-3.200Z"/></symbol>
     <symbol id="gh" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
   </defs>
 </svg>
-<script src="app.js" defer></script>
+<script src="app.js?v=4" defer></script>
 </body>
 </html>
