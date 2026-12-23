@@ -34,6 +34,21 @@
     requestAnimationFrame(step);
   }
 
+  // the video loads from YouTube only when asked for
+  const video = document.querySelector("[data-video]");
+  if (video) video.addEventListener("click", e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${video.dataset.video}?autoplay=1&rel=0&playsinline=1`;
+    f.title = "AgentV Shield in 2 minutes";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    video.replaceWith(f);
+    f.focus();
+  });
+
   // live activity feed simulation
   const feed = document.getElementById("feed");
   const pause = document.getElementById("pause");
